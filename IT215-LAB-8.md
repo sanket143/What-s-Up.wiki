@@ -53,6 +53,7 @@ $ rm nosuchfile > nosuchfile # read NOTES[1]
 ### Redirecting ``stdout`` and ``stderr``
 
 ``stdout``: Normal Output
+
 ``stderr``: Error and warning messages
 
 ```bash

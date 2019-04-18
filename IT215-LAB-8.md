@@ -148,7 +148,7 @@ $ ls -sh1 | sort | head -n 5
 ```bash
 #!/bin/bash
 # getsize.sh
-# TODO: Find a way to do this using cut, ls and wc :man_shrugging: 
+# TODO: Find a way to do this using cut, ls and wc 🤷🏻‍♂️
 
 if [ $# -eq 0 ]; then
     
@@ -158,4 +158,3 @@ else
     printf "\n";
 fi
 ```
-:man_shrugging:

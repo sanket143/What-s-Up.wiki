@@ -24,7 +24,7 @@ This is the default algorithm in most Linux distributions. It attempts to distri
 Noop scheduler in principle does not reorder requests. However, if a new request is immediately after the previous request, the new one will be merged into the existing one in the queue.
 
 **Deadline**:
-This scheduling algorithm places I/O requests in a priority queue so each is guaranteed to be ran within a certain time. It is often used in real-time operating systems.
+This scheduling algorithm places I/O requests in a priority queue so each is guaranteed to be ran within a certain time. It is often used in real-time operating systems. It checks to see if any deadlines have expired, and starts a new batch at the request with the expired deadline if so.
 
 **Anticipatory**:
 This algorithm attempts to reorder all disk I/O operations to optimize disk seeks. It is designed to increase performance on systems that have slow disks. [(Paper)](https://www.cs.rice.edu/~druschel/publications/nwcs.pdf)
